@@ -16,6 +16,5 @@ categories = ["development-tools"]
 hmac = { version = "0.12" }
 sha2 = { version = "0.10" }
 base64 = { version = "0.22" }
-serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1" }
 thiserror = { version = "2" }
